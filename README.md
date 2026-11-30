@@ -280,8 +280,8 @@ Usamos mensagens de commit curtas e padronizadas:
 | Nome | GitHub |
 |------|--------|
 | Luis Antonio Arruda Neto | [@lluisneto](https://github.com/lluisneto) |
-| Luciano Victor Costa de Carvalho |  |
-| Mateus Augusto Dantas Dias |  |
+| Luciano Victor Costa de Carvalho | [@lucianovitor636](https://github.com/lucianovitor636) |
+| Mateus Augusto Dantas Dias | [@ic3august](https://github.com/ic3august) |
 
 ---
 
@@ -292,5 +292,5 @@ Usamos mensagens de commit curtas e padronizadas:
 | **Curso** | Engenharia de Software |
 | **Disciplina** | Programação Orientada a Objetos |
 | **Instituição** | UNDB |
-| **Professor(a)** |SEBASTIÃO |
+| **Professor(a)** | Rondineli Seba Salomão |
 | **Período** | 4 |
